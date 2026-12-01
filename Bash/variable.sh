@@ -1,0 +1,5 @@
+#!/bin/bash
+FIRST_NAME=HARRIET
+LAST_NAME=OKOH
+
+echo helllo $FIRST_NAME $LAST_NAME
